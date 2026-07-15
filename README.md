@@ -4,6 +4,9 @@
                CloudFront
                     │
                     ▼
+    Application Load Balancer (ALB) & ASG
+                    │
+                    ▼
           EC2 (Nginx + PHP Portfolio)
                     │
         ┌───────────┴────────────┐
